@@ -72,16 +72,6 @@ Sou cientista de dados e desenvolvedor. Gosto de levar uma ideia do começo ao f
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,docker,linux,nginx,githubactions,git,cloudflare,vercel&perline=10" alt="Dados e infraestrutura"/>
 </p>
 
-## ⚙️ Como eu coloco no ar
-
-```text
-git push ──► webhook ──► Komodo clona e builda no servidor ──► Docker + Caddy (HTTPS) ──► site atualizado
-                                     │
-                     Oracle Cloud ARM · backups diários no Object Storage e no Autonomous DB
-```
-
-Código só no GitHub, build e deploy automáticos num servidor ARM na Oracle Cloud, HTTPS com Let's Encrypt e backup diário com retenção de 12 meses.
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0ea5e9,50:1e3a8a,100:0f172a&section=footer" width="100%" alt=""/>
